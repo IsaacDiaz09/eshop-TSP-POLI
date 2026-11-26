@@ -39,19 +39,14 @@ docker-compose exec backend python manage.py test api.tests
 
 ### Accesos Locales
 *   **Tienda (Frontend)**: [http://localhost](http://localhost) (Puerto 80)
-*   **Administrador de Django**: [http://localhost/admin/](http://localhost/admin/) (admin / adminpassword)
+*   **Administrador de Django**: [http://localhost/admin/](http://localhost/admin/)
+*   **Cuenta de administrador local**: Si necesitas crear una, ejecuta `docker-compose exec backend python manage.py createsuperuser`.
 
 ---
 
 ## 🌐 Despliegue en la Nube (Azure Container Apps)
 
-La solución está desplegada en **Azure Container Apps** configurada bajo el nivel gratuito (Free Tier):
-
-*   **Sitio Web**: [https://frontend.icyforest-b75998fd.eastus.azurecontainerapps.io](https://frontend.icyforest-b75998fd.eastus.azurecontainerapps.io)
-*   **Panel de Administración**: [https://frontend.icyforest-b75998fd.eastus.azurecontainerapps.io/admin/](https://frontend.icyforest-b75998fd.eastus.azurecontainerapps.io/admin/) (admin / adminpassword)
-
-> [!NOTE]
-> **Arranque en Frío**: Para optimizar costos, se configuraron recursos mínimos (0.25 vCPU, 0.5 GiB) y escalado activo a cero (`min-replicas 0`). Tras inactividad, la primera solicitud puede demorar entre 20 y 40 segundos.
+La demo pública en **Azure Container Apps** fue retirada. Usa las instrucciones de ejecución local para probar el proyecto.
 
 ### Comando de Limpieza (Azure)
 ```bash
